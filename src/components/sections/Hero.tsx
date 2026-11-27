@@ -1,6 +1,7 @@
 import { motion, useReducedMotion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import headshot from '../../assets/headshot.jpg';
+import { WHATSAPP_URL } from '../../data/contact';
 
 const Hero = () => {
   const reduce = useReducedMotion();
@@ -25,26 +26,38 @@ const Hero = () => {
             {...rise(0.08)}
             className="font-display text-ivory font-medium text-[44px] leading-[1.02] sm:text-6xl md:text-[80px] tracking-[-0.02em]"
           >
-            Trained as a civil engineer. Now I build software with AI.
+            If you can think it, I can build it.
           </motion.h1>
 
           <motion.p {...rise(0.16)} className="mt-8 text-lg md:text-xl leading-relaxed text-sanctum-300 max-w-[34rem]">
-            I design and ship web apps and AI tools for churches, businesses and organisations. AI lets me move fast.
-            Engineering discipline makes what I build hold up when real people use it.
+            Web apps, websites, automation and AI tools for businesses and organisations. Built fast with AI, built
+            properly with engineering discipline.
           </motion.p>
 
-          <motion.div {...rise(0.24)} className="mt-10 flex flex-col sm:flex-row gap-3">
-            <Link
-              to="/#work"
+          <motion.p {...rise(0.2)} className="mt-4 text-base text-stone">
+            Trained as a civil engineer. Now I build software with AI.
+          </motion.p>
+
+          <motion.div {...rise(0.24)} className="mt-10 flex flex-col sm:flex-row sm:items-center gap-3">
+            <a
+              href={WHATSAPP_URL}
+              target="_blank"
+              rel="noreferrer"
               className="px-7 py-4 bg-gold-500 hover:bg-gold-400 text-ink font-semibold rounded-full text-center transition-colors"
             >
-              See my work
-            </Link>
+              Chat on WhatsApp
+            </a>
             <Link
               to="/contact"
               className="px-7 py-4 border border-line hover:border-stone text-ivory font-semibold rounded-full text-center transition-colors"
             >
-              Start a project
+              Send a message
+            </Link>
+            <Link
+              to="/#work"
+              className="py-3 sm:ml-3 text-center text-ivory hover:text-gold-400 underline underline-offset-4 transition-colors"
+            >
+              See my work
             </Link>
           </motion.div>
         </div>
