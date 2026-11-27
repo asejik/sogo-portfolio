@@ -5,6 +5,7 @@ import { MotionConfig } from 'framer-motion';
 import SEO from './components/ui/SEO';
 import Navbar from './components/layout/Navbar';
 import Hero from './components/sections/Hero';
+import HowToStart from './components/sections/HowToStart';
 import Work from './components/sections/Work';
 import Process from './components/sections/Process';
 import About from './components/sections/About';
@@ -51,6 +52,7 @@ const Home = () => (
     />
     <main>
       <Hero />
+      <HowToStart />
       <Work />
       <Process />
       <About />
