@@ -39,7 +39,7 @@ files.forEach(file => {
   // Find and replace the global tags with the article-specific tags
   let customHtml = baseHtml
     .replace(/<title>.*?<\/title>/g, `<title>${metaTitle}</title>`)
-    .replace(/content="Civil engineer turned[^"]*"/g, `content="${metaDesc}"`)
+    .replace(/content="Web apps, websites, automation[^"]*"/g, `content="${metaDesc}"`)
     .replace(/content="Sogo Ayenigba \| AI Application Developer[^"]*"/g, `content="${metaTitle}"`)
     .replace(/content="https:\/\/asejik\.com\/og-image\.jpg"/g, `content="${metaImage}"`)
     .replace(/content="https:\/\/asejik\.com\/"/g, `content="${metaUrl}"`)

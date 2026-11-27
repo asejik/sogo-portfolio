@@ -47,7 +47,7 @@ const Home = () => (
   <>
     <SEO
       title="AI Application Developer"
-      description="Civil engineer turned AI application developer. I design and ship web apps and AI tools for churches, businesses and organisations."
+      description="Web apps, websites, automation and AI tools for businesses and organisations. Built fast with AI, built properly with engineering discipline."
       url="/"
     />
     <main>
