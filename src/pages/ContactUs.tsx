@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowLeft, Send, CheckCircle } from 'lucide-react';
 import SEO from '../components/ui/SEO';
-import { CONTACT_EMAIL } from '../data/contact';
+import { CONTACT_EMAIL, WHATSAPP_URL } from '../data/contact';
 
 const ContactUs = () => {
   const [formData, setFormData] = useState({
@@ -66,7 +66,8 @@ const ContactUs = () => {
             Let's Build Something.
           </h1>
           <p className="text-sanctum-300">
-            Fill out the form below and I'll get back to you shortly. Prefer email? Write to{' '}
+            Chat with me on WhatsApp, or fill out the form below and I'll reply within a few hours. Prefer email?
+            Write to{' '}
             <a
               href={`mailto:${CONTACT_EMAIL}`}
               className="text-ivory hover:text-gold-400 underline underline-offset-4 transition-colors"
@@ -75,6 +76,14 @@ const ContactUs = () => {
             </a>
             .
           </p>
+          <a
+            href={WHATSAPP_URL}
+            target="_blank"
+            rel="noreferrer"
+            className="inline-block mt-6 px-7 py-4 bg-gold-500 hover:bg-gold-400 text-ink font-semibold rounded-full transition-colors"
+          >
+            Chat on WhatsApp
+          </a>
         </div>
 
         <div className="bg-sanctum-800/40 backdrop-blur-md border border-white/10 p-8 rounded-3xl shadow-xl">
@@ -143,7 +152,7 @@ const ContactUs = () => {
               <CheckCircle size={64} className="text-green-400 mb-6" />
               <h3 className="text-3xl font-bold mb-4 text-white">Message Sent!</h3>
               <p className="text-sanctum-300 mb-8 max-w-md">
-                Thank you for reaching out, <span className="text-gold-400 font-semibold">{formData.name}</span>. I have received your message and will reply to your email shortly.
+                Thanks! I'll reply within a few hours with my thoughts on scope, timeline and cost.
               </p>
               <Link
                 to="/"
