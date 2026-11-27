@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { CONTACT_EMAIL } from '../../data/contact';
+import { CONTACT_EMAIL, WHATSAPP_URL } from '../../data/contact';
 
 const Contact = () => {
   return (
@@ -12,20 +12,20 @@ const Contact = () => {
           Tell me what you want to build. I'll reply with honest thoughts on scope, timeline and cost.
         </p>
         <div className="mt-10 flex flex-col sm:flex-row gap-3">
+          <a
+            href={WHATSAPP_URL}
+            target="_blank"
+            rel="noreferrer"
+            className="px-8 py-4 bg-gold-500 hover:bg-gold-400 text-ink font-semibold rounded-full text-center transition-colors"
+          >
+            Chat on WhatsApp
+          </a>
           <Link
             to="/contact"
-            className="px-8 py-4 bg-gold-500 hover:bg-gold-400 text-ink font-semibold rounded-full text-center transition-colors"
+            className="px-8 py-4 border border-line hover:border-stone text-ivory font-semibold rounded-full text-center transition-colors"
           >
             Send me a message
           </Link>
-          <a
-            href="https://linkedin.com/in/sogoayenigba"
-            target="_blank"
-            rel="noreferrer"
-            className="px-8 py-4 border border-line hover:border-stone text-ivory font-semibold rounded-full text-center transition-colors"
-          >
-            Connect on LinkedIn
-          </a>
         </div>
         <p className="mt-8 text-stone">
           Or email{' '}
@@ -34,6 +34,15 @@ const Contact = () => {
             className="text-ivory hover:text-gold-400 underline underline-offset-4 transition-colors"
           >
             {CONTACT_EMAIL}
+          </a>
+          , or connect on{' '}
+          <a
+            href="https://linkedin.com/in/sogoayenigba"
+            target="_blank"
+            rel="noreferrer"
+            className="text-ivory hover:text-gold-400 underline underline-offset-4 transition-colors"
+          >
+            LinkedIn
           </a>
         </p>
       </div>
