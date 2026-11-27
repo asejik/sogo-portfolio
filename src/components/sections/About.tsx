@@ -25,8 +25,8 @@ const About = () => {
             </p>
             <p>
               Along the way I co-founded a startup, trained at MEST Africa in Ghana, and built websites the
-              traditional way. When AI coding tools arrived, everything clicked. I now build full applications by
-              directing AI, and I have shipped apps that organisations rely on.
+              traditional way. When AI coding tools arrived, everything clicked. I now build full applications with
+              AI-assisted development, and I have shipped apps that organisations rely on.
             </p>
             <p>
               Right now I work on AI evaluation and training projects, helping make AI models better, and I take on a

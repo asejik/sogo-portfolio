@@ -9,7 +9,7 @@ const steps = [
   },
   {
     title: 'Build with AI',
-    text: 'I direct AI tools like Claude and Gemini to write the code, and review what they produce. AI is fast. It is not always right.',
+    text: 'I use AI-assisted development with tools like Claude and Gemini, and review everything they produce. AI is fast. It is not always right.',
   },
   {
     title: 'Lock it down',
